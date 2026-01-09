@@ -1,0 +1,2 @@
+& C:/Users/julia/AppData/Local/Programs/Python/Python313/python.exe "c:/Users/julia/Downloads/Data Analysis Course/Assignment 2/chapter_3_script.py"
+& C:/Users/julia/AppData/Local/Programs/Python/Python313/python.exe "c:/Users/julia/Downloads/Data Analysis Course/Assignment 2/chapter_3_script.py"

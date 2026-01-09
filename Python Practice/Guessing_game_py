@@ -1,0 +1,30 @@
+
+# make guessing game
+
+# import packages
+from random import randint
+
+# generate random number
+number = randint(1, 100)
+
+# ask user for a guess
+guess = input("What is the number?")
+
+# give feedback
+guessed_number = int(guess)
+if guessed_number == number:
+    print("Correct!")
+elif guessed_number > number:
+    print("Too high!")
+else:
+    print("Too low!")
+
+# more tries
+while guessed_number != number:
+    guessed_number = input("What is the number?")
+    if guessed_number == number:
+        print("Correct!")
+    elif guessed_number > number:
+        print("Too high!")
+    else:
+        print("Too low!")
